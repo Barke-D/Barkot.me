@@ -1,0 +1,6 @@
+{
+  "name": "Barkot Portfolio",
+  "description": "Personal portfolio for Barkot Desalegn Shetie, an AI & ML Student and Software Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
